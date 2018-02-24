@@ -2,7 +2,7 @@ Pioneer decals library.
 
 Subtractors
 
-Subsets
+[Subset decals](https://github.com/nozmajner/Decals/wiki/Subsets)
 
 Info decals
 
