@@ -8,7 +8,7 @@ Porthole
 
 Surface lights   
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_04.png)
-![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_05.png) 
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_05.png)
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_07.png)     
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_08.png)
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_11.png)
