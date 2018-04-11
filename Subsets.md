@@ -19,5 +19,18 @@ Sensor lens
 Hatch fastener   
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_13.png)
 
-Connector socket (covered)   
+Connector socket    
 ![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_14.png)
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_20.png)   
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_19.png)
+
+Anchors   
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_15.png)
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_18.png)   
+
+Covers   
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_17.png)
+
+Handhold   
+![](https://raw.githubusercontent.com/nozmajner/Decals/master/CustomDecals/decals02/icons/c_decal02_21.png)
+
