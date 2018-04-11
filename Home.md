@@ -1,6 +1,6 @@
 Pioneer decals library.
 
-Subtractors
+[Subtractors](https://github.com/nozmajner/Decals/wiki/Subtractors)
 
 [Subset decals](https://github.com/nozmajner/Decals/wiki/Subsets)
 
